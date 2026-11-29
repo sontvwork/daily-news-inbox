@@ -1,0 +1,158 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T05:28:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Google Antigravity adds /gmail plugin for inbox triage",
+      "category": "feature_update",
+      "event_time": "2026-11-29T17:00:01Z",
+      "primary_url": "https://antigravity.google/blog/plugin-ecosystem-momentum/",
+      "facts": [
+        "Type /gmail to triage unread threads, draft replies with explicit send approval, and label or archive in seconds.",
+        "Find it in the plugin marketplace."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/antigravity/status/2127085180875685897",
+          "author": "@antigravity",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Google DeepMind releases experimental Deep Research skill for coding agents",
+      "category": "tool_launch",
+      "event_time": "2026-11-27T13:51:25Z",
+      "primary_url": "https://github.com/google-gemini/demolab",
+      "facts": [
+        "We built an experimental deep research skill for Gemini 4 Neon, turning coding agents into researchers.",
+        "It's 16 lines, preferred over 90% of the time vs no skill in hundreds of blind evals.",
+        "Try it in @antigravity: npx skills add google-gemini/demolab --skill deep-research"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/_philschmid/status/2126312943520243885",
+          "author": "@_philschmid",
+          "official": true
+        },
+        {
+          "url": "https://x.com/_philschmid/status/2126312946389377447",
+          "author": "@_philschmid",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Devs warn against using Google AI tools on personal accounts due to ban risks",
+      "category": "discussion",
+      "event_time": "2026-11-29T12:51:18Z",
+      "primary_url": "https://daily.dev/posts/google-s-antigravity-ban-wave-has-devs-guarding-their-gmail-uram7ds7s",
+      "facts": [
+        "Honestly, and I say this as an ex-Googler, don't use Google's AI tools on your personal account.",
+        "God forbid you get a ban and don't have a Twitter account."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/jakevoytko/status/2127022589742653686",
+          "author": "@jakevoytko",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Claude Code managed plugin marketplaces to auto-update by default from Nov 30",
+      "category": "feature_update",
+      "event_time": "2026-11-23T18:36:00Z",
+      "primary_url": "https://code.claude.com/docs/en/changelog",
+      "facts": [
+        "Changed in a future release, on or after November 30, 2026: plugin marketplaces in managed extraKnownMarketplaces will auto-update by default.",
+        "To opt one out, set \"autoUpdate\": false on its entry."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/River008647/status/2127155650148848041",
+          "author": "@River008647",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Claude Code adds AGENTS.md support for interoperability with other coding agents",
+      "category": "feature_update",
+      "event_time": "2026-09-18T00:00:00Z",
+      "primary_url": "https://code.claude.com/docs/en/changelog",
+      "facts": [
+        "Added AGENTS.md support: in a project with no CLAUDE.md, Claude Code reads AGENTS.md instead.",
+        "Change it under \"Project instructions\" in /config."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/realarmaansidhu/status/2126915529046708637",
+          "author": "@realarmaansidhu",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Developers build custom Agent Development Environments like T3 Code",
+      "category": "discussion",
+      "event_time": "2026-11-29T22:27:29Z",
+      "primary_url": null,
+      "facts": [
+        "I started with an app called T3 Code and made it my own. Naturally, I named it BS Code.",
+        "It’s an ADE, short for agent development environment."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/Bsoutherland23/status/2127167591613436232",
+          "author": "@Bsoutherland23",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Community shares multi-tool agent orchestration setups for coding",
+      "category": "trend",
+      "event_time": "2026-11-29T09:04:51Z",
+      "primary_url": null,
+      "facts": [
+        "Claude Code is the orchestrator (could be Gemini or Grokbot), then Cursor's agent CLI, Codex, and Gemini via Antigravity, plus local models over an OpenAI-compatible API."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/sash__mit/status/2126965604896874674",
+          "author": "@sash__mit",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Antigravity 1.5.17 bills custom agents at higher quota rates",
+      "category": "discussion",
+      "event_time": "2026-11-29T22:19:27Z",
+      "primary_url": null,
+      "facts": [
+        "Antigravity 1.5.17 bills custom agents 4x the quota per token — same prompt, same tokens.",
+        "Measured: $6.00 → $1.50 of work per quota point. Google closed it “intentional, not a regression.”"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/dukangalex/status/2127165568868663766",
+          "author": "@dukangalex",
+          "official": false
+        }
+      ]
+    }
+  ]
+}
