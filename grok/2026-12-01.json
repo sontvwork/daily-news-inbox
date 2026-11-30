@@ -1,0 +1,131 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:35:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Cursor becomes Grok Build with rewritten Agents Window",
+      "category": "feature_update",
+      "event_time": "2026-11-30T18:30:20Z",
+      "primary_url": "https://grok.com/news/cursor-is-now-grok-build",
+      "facts": [
+        "SpaceXSI’s and Cursor’s coding products come together under the Grok Build brand.",
+        "The new Agents Window loads faster, uses less memory, and is 3x more responsive.",
+        "Starting December 7, use @Build in place of @Cursor in Slack, GitHub, Linear, Jira, or other apps."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/build/status/2127470300136964424", "author": "@build", "official": true},
+        {"url": "https://x.com/build/status/2127470312220676455", "author": "@build", "official": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "GitHub Copilot deprecates Claude Opus 4.8 (fast)",
+      "category": "feature_update",
+      "event_time": "2026-11-30T21:30:09Z",
+      "primary_url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "facts": [
+        "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+        "This change follows Anthropic’s decision to end access to the model.",
+        "Claude Opus 4.8 (fast) is no longer available in the Copilot model picker."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/GHchangelog/status/2127515551484231946", "author": "@GHchangelog", "official": true}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "OpenCode launches official mobile app for iPhone and Android",
+      "category": "tool_launch",
+      "event_time": "2026-11-30T19:23:10Z",
+      "primary_url": "https://opencode.ai/mobile",
+      "facts": [
+        "Start and steer sessions from your phone, wherever you are.",
+        "OpenCode Mobile is a remote for OpenCode on your computer. Your sessions keep running there; the app shows them and lets you steer them.",
+        "Install OpenCode on your iPhone from the App Store, or on your Android phone from Google Play."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/opencode/status/2127483593572139374", "author": "@opencode", "official": true},
+        {"url": "https://x.com/opencode/status/2127483961354097057", "author": "@opencode", "official": true}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Google clarifies account suspension unrelated to Antigravity or Gemini",
+      "category": "discussion",
+      "event_time": "2026-11-30T02:03:47Z",
+      "primary_url": "https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/",
+      "facts": [
+        "Google now says the suspension was “a mistake on our part” caused by its anti-hijacking systems, and that it had nothing to do with AI usage.",
+        "For Antigravity or Gemini users who break its prohibited use policies, it says its standard approach is to disable access to that particular service and warn the user first.",
+        "The company is significantly expanding the use of SMS verification so more users can resolve suspensions themselves."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/NewsFromGoogle/status/2127222026578563134", "author": "@NewsFromGoogle", "official": true}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Claude Security plugin now runs as a GitHub Action",
+      "category": "feature_update",
+      "event_time": "2026-11-30T19:37:44Z",
+      "primary_url": "https://code.claude.com/docs/en/claude-security",
+      "facts": [
+        "The Claude Security plugin runs a multi-agent vulnerability scan of your codebase inside a Claude Code session.",
+        "On a pull request, the plugin’s GitHub Actions job scans the change, posts a review and suggested fixes, and can block the merge.",
+        "You can also triage scanner findings, reduce your attack surface, and watch scans live."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ClaudeDevs/status/2127487260300079139", "author": "@ClaudeDevs", "official": true}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "OpenCode 2.4.3 adds Automations view in Desktop",
+      "category": "feature_update",
+      "event_time": "2026-11-29T00:00:00Z",
+      "primary_url": "https://opencode.ai/changelog/v2.4.3",
+      "facts": [
+        "Open Automations from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them.",
+        "Desktop adds Modus, Alabaster, VS Code, Cyberdream, Poimandres, Oxocarbon, Sakura, Espresso, Witch Hazel, E-Ink, and Dune, and calibrates all 35 existing non-default themes for WCAG 2.2 contrast.",
+        "Added MCP skills improvements, including per-version approval prompts when loading a skill from an MCP server."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/opencode/status/2127442432409399313", "author": "@opencode", "official": true}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Developers share multi-agent workflows using Codex as master session",
+      "category": "discussion",
+      "event_time": "2026-11-30T22:35:00Z",
+      "primary_url": null,
+      "facts": [
+        "I’ve moved to one master session in Codex where I start most of my work, it also runs on a schedule and checks in on all my sessions every hour (configurable).",
+        "All work happens in groups with manager sessions responsible for large chunks or persistent lines of work.",
+        "These agents can be codex sessions or any other model (like the sweet-sweet Opus 5.5)."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ant_murphy/status/2127531871424897456", "author": "@ant_murphy", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "T3 Code used to sync rules, skills and MCPs across Claude, Codex, Cursor and Antigravity",
+      "category": "discussion",
+      "event_time": "2026-11-30T20:39:27Z",
+      "primary_url": null,
+      "facts": [
+        "T3 Code lets you configure MCP servers (per environment + per project) and automatically shares them across Claude, Codex, Cursor, and Antigravity.",
+        "One source of truth for Rules (AGENTS.md) and one folder for all Skills.",
+        "I can pick Claude, Codex, Cursor, or Antigravity on any thread, on either machine, and every agent gets the exact same rules, skills, and MCPs."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/akacronos/status/2127502791522316510", "author": "@akacronos", "official": false}
+      ]
+    }
+  ]
+}
