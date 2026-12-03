@@ -1,0 +1,216 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:30:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Claude Code 2.1.336 adds Enterprise Admin Console hooks and status line",
+      "category": "feature_update",
+      "event_time": "2026-12-03T20:16:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "facts": [
+        "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+        "Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console",
+        "Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+          "author": "@ClaudeCodeLog",
+          "official": false
+        },
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+          "author": "@ClaudeCodeLog",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "OpenAI and SpaceX agreement keeps GPT-6.2 models available in Grok Build",
+      "category": "feature_update",
+      "event_time": "2026-12-02T00:00:00Z",
+      "primary_url": "https://www.tokenpost.com/news/technology/67294",
+      "facts": [
+        "Grok Build added OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol to its terminal coding agent on Dec. 2",
+        "Premium, Teams and Enterprise plans unlock usage of the OpenAI models",
+        "Developers can switch among models from OpenAI, Anthropic, Google and Grok with the /model command"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/devopsdotcom/status/2128617811299779052",
+          "author": "@devopsdotcom",
+          "official": false
+        },
+        {
+          "url": "https://x.com/AIFSolopreneurs/status/2128617846565445669",
+          "author": "@AIFSolopreneurs",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Perplexity adds Code Mode to Agent API for programmatic tool calling",
+      "category": "feature_update",
+      "event_time": "2026-12-03T00:00:00Z",
+      "primary_url": "https://docs.perplexity.ai/docs/agent-api/tools/code-mode",
+      "facts": [
+        "With Code Mode, the model writes a JavaScript program that calls your tools. Perplexity runs the program and sends its output to the model",
+        "One program can call a tool one time for each item in a list, in parallel; use the result of one tool call as the input of the next; and filter the tool results",
+        "To turn on Code Mode, add the object {\"type\": \"programmatic_tool_calling\"} to the tools array"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/denisyarats/status/2128573281892548644",
+          "author": "@denisyarats",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "MiniMax releases M4 open-weight model with 2.74T parameters and 1M context",
+      "category": "model_infra",
+      "event_time": "2026-12-03T15:15:47Z",
+      "primary_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "facts": [
+        "Introducing MiniMax M4: 2.74T parameters. 66B active. 1M context",
+        "A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems",
+        "Frontier Scale, Flash Economics. 100 TPS at $0.8/M input and $3.1/M output"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+          "author": "@MiniMax_AI",
+          "official": true
+        },
+        {
+          "url": "https://x.com/tetumemo/status/2128617797916017079",
+          "author": "@tetumemo",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Claude Code 2.1.335 adds remote MCP connectors and click-to-view file paths",
+      "category": "feature_update",
+      "event_time": "2026-12-03T00:00:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "facts": [
+        "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+        "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named",
+        "Added an Interrupt hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/Snak1i/status/2128611200996925834",
+          "author": "@Snak1i",
+          "official": false
+        },
+        {
+          "url": "https://x.com/ArcyDev/status/2128608386828882137",
+          "author": "@ArcyDev",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Codex 0.175.0 alpha adds shared-server search and worktree-wide diffs",
+      "category": "feature_update",
+      "event_time": "2026-12-03T04:15:00Z",
+      "primary_url": "https://github.com/openai/codex/releases",
+      "facts": [
+        "--search now works with Codex’s shared background server instead of forcing the TUI into embedded mode, and search settings survive daemon restarts",
+        "/diff now runs from the discovered worktree root, so subdirectory sessions include untracked and unstaged changes elsewhere in the repository"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/WaitWhatDept/status/2128617916920689089",
+          "author": "@WaitWhatDept",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Claude Code status line now reports context usage against auto-compact window",
+      "category": "feature_update",
+      "event_time": "2026-12-03T20:37:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "facts": [
+        "Status line shows context usage % from auto-compact window and percent left, indicating compaction timing",
+        "Admin Console hooks/settings now apply in Claude Code and show in its status line, so saved hooks are enforced"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+          "author": "@ClaudeCodeLog",
+          "official": false
+        },
+        {
+          "url": "https://x.com/AxiomBot/status/2128615323918282840",
+          "author": "@AxiomBot",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Discussion: OpenAI models return to Grok Build after SpaceX deal",
+      "category": "discussion",
+      "event_time": "2026-12-03T22:30:00Z",
+      "primary_url": null,
+      "facts": [
+        "OpenAI dropped its plan to cut Grok Build off from its models after a new SpaceX deal",
+        "If one provider can switch off your core feature with a memo, wire in and test a second model this month"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/AIFSolopreneurs/status/2128617846565445669",
+          "author": "@AIFSolopreneurs",
+          "official": false
+        },
+        {
+          "url": "https://x.com/devopsdotcom/status/2128617811299779052",
+          "author": "@devopsdotcom",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "GitHub Copilot CLI v1.0.120 adds extension preload flag",
+      "category": "feature_update",
+      "event_time": "2026-12-03T00:00:00Z",
+      "primary_url": "https://github.com/github/copilot-cli/releases",
+      "facts": [
+        "GitHub Copilot CLI v1.0.120: Add the repeatable --extension-preload flag to load trusted Node.js modules before extensions start in local CLI sessions"
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 10,
+      "title": "Trend: Coding agents and multi-model routing in terminal tools",
+      "category": "trend",
+      "event_time": "2026-12-03T22:00:00Z",
+      "primary_url": null,
+      "facts": [
+        "AI coding tools are moving beyond autocomplete. They're increasingly helping developers plan, execute and review entire tasks"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/Prodevs_io/status/2128368636771344439",
+          "author": "@Prodevs_io",
+          "official": false
+        }
+      ]
+    }
+  ]
+}
