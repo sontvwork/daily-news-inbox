@@ -1,0 +1,128 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T05:32:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Claude Code 2.1.337 adds plugin install from git and background skills",
+      "category": "feature_update",
+      "event_time": "2026-12-04T19:25:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "facts": [
+        "Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away.",
+        "Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation.",
+        "Claude Code retires its Artifact preview and live-room actions."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/PiebaldAI/status/2128980835764437484", "author": "@PiebaldAI", "official": false},
+        {"url": "https://x.com/alexmichael/status/2128935066310984062", "author": "@alexmichael", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Cognition raises over $3 billion at $78 billion valuation for Devin",
+      "category": "funding",
+      "event_time": "2026-12-03T19:00:00Z",
+      "primary_url": "https://cognition.com/blog/cognition-at-78b",
+      "facts": [
+        "Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.",
+        "Since our last round in September, daily merged Devin PRs have gone up 95%, and our revenue run-rate has grown from nearly $900M to over $1.4B.",
+        "Approximately 20% of Devin sessions now involve security work, and Devin Security scans have grown 5x in the past two months."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ChanceMack/status/2128968215824863521", "author": "@ChanceMack", "official": false},
+        {"url": "https://x.com/beamstart/status/2128953566656114847", "author": "@beamstart", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "GitHub Copilot Fusion leads Coding Agent Index and Terminal-Bench 4.1",
+      "category": "trend",
+      "event_time": "2026-12-04T18:00:00Z",
+      "primary_url": "https://www.tokenpost.com/news/technology/68665",
+      "facts": [
+        "Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index with a score of 60, at a third of the Cost per Task of Claude Opus 5.5 in Claude Code.",
+        "Copilot Fusion scores 71% on Terminal-Bench 4.1, ahead of Claude Opus 5.5 in Claude Code (max, 65%) and Gemini 4 Neon (65%).",
+        "Copilot Fusion uses 7.7M tokens per task, compared with 15.9M for Claude Opus 5.5 in Claude Code (max)."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/github/status/2128918241187934511", "author": "@github", "official": true},
+        {"url": "https://x.com/TeksEdge/status/2128980166860779648", "author": "@TeksEdge", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Discussion praises Codex computer use integration over competitors",
+      "category": "discussion",
+      "event_time": "2026-12-04T22:24:00Z",
+      "primary_url": null,
+      "facts": [
+        "Codex’s computer use is seriously on another level. Neither Claude Code nor Antigravity seems to have matched this level of integration yet.",
+        "The impressive part isn't just that an AI can control a computer. It's how naturally the entire experience works, right from its first major release."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/BoboLinNotes/status/2128978654051123317", "author": "@BoboLinNotes", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Free Claude Code skills package for product shipping workflow",
+      "category": "tool_launch",
+      "event_time": "2026-12-04T22:32:00Z",
+      "primary_url": null,
+      "facts": [
+        "I packaged how I use Claude Code into 5 free skills, one for each step of shipping a product: design, generate, back end, build and launch.",
+        "One command installs them: /plugin marketplace add spacedevin/claude-skills",
+        "MIT-licensed, and they work in any agent that reads SKILL.md."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/spacedevin/status/2128980730470711512", "author": "@spacedevin", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Multi-agent workbench SoduWork discussed for collaborative AI development",
+      "category": "discussion",
+      "event_time": "2026-12-04T05:52:00Z",
+      "primary_url": null,
+      "facts": [
+        "It’s an open-source workbench that allows multiple AI agents, potentially running on different models, to collaborate on development tasks.",
+        "An agent can focus on building something while another takes responsibility for reviewing the work, validating the output and checking whether the original requirements have actually been met."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Weeleey6/status/2128729218968134112", "author": "@Weeleey6", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Devin Security Bot now live in Devin Security",
+      "category": "feature_update",
+      "event_time": "2026-12-04T21:28:00Z",
+      "primary_url": "https://docs.devin.ai/security/security-bot",
+      "facts": [
+        "Learn more and get started with the Security Bot, live today in Devin Security."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/cognition/status/2128964651811487771", "author": "@cognition", "official": true}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Hot discussion on multi-model orchestration leading benchmarks over single models",
+      "category": "trend",
+      "event_time": "2026-12-04T22:30:00Z",
+      "primary_url": null,
+      "facts": [
+        "A new-ish multi-model orchestration system is now #1 on the independent Artificial Analysis Coding Agent Index.",
+        "GitHub Copilot Fusion Max → 60 → $4.13, Claude Code + Opus 5.5 Max → 58 → $12.61."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/TeksEdge/status/2128980166860779648", "author": "@TeksEdge", "official": false},
+        {"url": "https://x.com/ShengyuFu/status/2128908425338003924", "author": "@ShengyuFu", "official": false}
+      ]
+    }
+  ]
+}
