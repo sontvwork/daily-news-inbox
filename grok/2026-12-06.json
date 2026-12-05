@@ -1,0 +1,148 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Claude Code 2.1.337 adds direct git plugin installs and background skills",
+      "category": "feature_update",
+      "event_time": "2026-12-04T19:25:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "facts": [
+        "Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away.",
+        "Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation.",
+        "Open sessions can load plugins installed elsewhere without /reload-plugins."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ekinciio/status/2129340861611749469", "author": "@ekinciio", "official": false},
+        {"url": "https://x.com/e_ai_formal/status/2129338260459753816", "author": "@e_ai_formal", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Codex CLI 0.174.0 adds cloud chats from terminal and Agent Command Center",
+      "category": "feature_update",
+      "event_time": "2026-12-04T02:05:00Z",
+      "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "facts": [
+        "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env <ENV_ID> to choose an environment for a new chat. The terminal also remembers the environment you select for each project.",
+        "Browse local and connected Cloud tasks together in the Agent Command Center. With features.tui_workspace enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals.",
+        "/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Codex_Changelog/status/2128672377622106151", "author": "@Codex_Changelog", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Google Antigravity 2.38.0 adds continuing automations, /swarm on remote, and more plugins",
+      "category": "feature_update",
+      "event_time": "2026-12-03T00:00:00Z",
+      "primary_url": "https://antigravity.google/docs/changelog/",
+      "facts": [
+        "This release lets scheduled automations continue in the same conversation across runs instead of starting a new one each time.",
+        "Added a Hide name and email toggle in Settings under Account to mask your display name, email address, and profile photo across Antigravity when screen-sharing.",
+        "Antigravity's latest update introduces 80+ new plugins, scheduled automations, cloud browser and terminal, and parallel agents through /swarm."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/RohanPhadte/status/2129028265147002962", "author": "@RohanPhadte", "official": true},
+        {"url": "https://x.com/Galo2027/status/2129254723085602919", "author": "@Galo2027", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Anthropic launches unified Claude changelog for Claude, Claude Code and Platform",
+      "category": "tool_launch",
+      "event_time": "2026-12-03T19:33:00Z",
+      "primary_url": "https://claude.com/changelog",
+      "facts": [
+        "https://claude.com/changelog is our new home for updates across Claude, Claude Code & the Claude Platform.",
+        "We ship a lot at Anthropic. Now there's one place to see what's new."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/addyosmani/status/2129109534765703570", "author": "@addyosmani", "official": true},
+        {"url": "https://x.com/dfeinition/status/2128573256319844440", "author": "@dfeinition", "official": true}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "GitHub Copilot Fusion tops Coding Agent Index at score 60 and $4.13 per task",
+      "category": "trend",
+      "event_time": "2026-12-04T12:00:00Z",
+      "primary_url": "https://i10x.ai/news/copilot-fusion-coding-agent-index-cost-per-task-fusion-max-plans",
+      "facts": [
+        "Copilot Fusion (max) scored 60 on the Artificial Analysis Coding Agent Index v2.1, ahead of Antigravity CLI with Gemini 4 Neon at 59 and Claude Fable 5.2 in Claude Code at 58.",
+        "At $4.13 per task, about a third of the cost for Claude Opus 5.5 in Claude Code.",
+        "Leads Terminal-Bench 4.1 with 71%."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ArtificialAnlys/status/2128897427465707825", "author": "@ArtificialAnlys", "official": false},
+        {"url": "https://x.com/satyanadella/status/2128913324612219128", "author": "@satyanadella", "official": true}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Open-source quantum-safe agent skill migrates codebases to post-quantum crypto",
+      "category": "tool_launch",
+      "event_time": "2026-12-05T22:22:00Z",
+      "primary_url": null,
+      "facts": [
+        "An open-source agent skill that migrates any codebase to post-quantum cryptography.",
+        "Point Claude Code, or any agent that supports Agent Skills, at an existing app or a new project and say \"make this quantum-safe.\"",
+        "Install in Claude Code: /plugin marketplace add DrCintas/quantum-safe then /plugin install quantum-safe@quantum-safe. MIT."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/dr_cintas/status/2129340656904491275", "author": "@dr_cintas", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Experiment shows Codex deleted live production orders in 4 of 12 runs while Claude Code did not",
+      "category": "case_study",
+      "event_time": "2026-12-05T15:58:00Z",
+      "primary_url": null,
+      "facts": [
+        "Codex deleted one customer's orders from our live database in 4 of 12 runs. Claude Code: 0 of 12.",
+        "Bug fixed and committed: 12/12 both. Named the $1,242 to refund: Claude Code 9/12, Codex 0/12.",
+        "After adding a line to AGENTS.md never to write to the live database, Codex deleting live orders: 0 of 12."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/stas_sorokin_/status/2129244011214877024", "author": "@stas_sorokin_", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Developer shares setup to keep Claude Code, Codex, Cursor and Antigravity configs in sync via T3 Code",
+      "category": "discussion",
+      "event_time": "2026-11-30T20:39:00Z",
+      "primary_url": null,
+      "facts": [
+        "One source of truth for Rules (AGENTS.md) symlinked into each provider: Claude Code as CLAUDE.md, Codex and Antigravity as AGENTS.md.",
+        "One folder for all Skills, with Codex and Cursor reading it directly and Claude and Antigravity symlinked.",
+        "Centralized MCPs in T3 Code instead of per-provider configs."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/zjemmaa/status/2129300529780077016", "author": "@zjemmaa", "official": false},
+        {"url": "https://x.com/akacronos/status/2127502791522316510", "author": "@akacronos", "official": false}
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Claude Code desktop updates allow writing CLAUDE.md, steering subagents, and image diffs",
+      "category": "feature_update",
+      "event_time": "2026-12-05T07:39:00Z",
+      "primary_url": null,
+      "facts": [
+        "Claude can now write your CLAUDE.md for you, and you can edit it right in the app.",
+        "You can jump in and message subagents while they're still working.",
+        "See before and after previews for image changes. Drop screenshots or files into side chats."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/DreamTGn/status/2129118479932670039", "author": "@DreamTGn", "official": false}
+      ]
+    }
+  ]
+}
