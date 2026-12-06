@@ -1,0 +1,155 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Google Antigravity hits 5M weekly users, resets Gemini quota, upgrades remote agents",
+      "category": "feature_update",
+      "event_time": "2026-12-05T22:05:13Z",
+      "primary_url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "facts": [
+        "Antigravity has reached 5 million weekly active users, announced by Varun Mohan.",
+        "Google reset the Gemini quota for everyone in announcing the milestone.",
+        "A bigger update makes remote agents more capable with /swarm, terminal access, Git integration, browser use, 80+ new plugins, and scheduled automations."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/_mohansolo/status/2129336314948681895", "author": "@_mohansolo", "official": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Antigravity adds visualization of context window usage and quota",
+      "category": "feature_update",
+      "event_time": "2026-12-06T20:16:48Z",
+      "primary_url": null,
+      "facts": [
+        "Users can now go to settings and enable visualizing context window usage and quota in Antigravity.",
+        "Larger context window doesn't mean better quality and can purely increase quota usage."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/_mohansolo/status/2129671417801441444", "author": "@_mohansolo", "official": true}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Freebuff launches Cloud Browser for free coding agent",
+      "category": "tool_launch",
+      "event_time": "2026-12-06T11:15:57Z",
+      "primary_url": "https://freebuff.com/",
+      "facts": [
+        "Your coding agent now has its own browser. And it’s free.",
+        "Introducing Cloud Browser as part of a Very Freebuff Holiday Day 6."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/FreebuffHQ/status/2129535309214035984", "author": "@FreebuffHQ", "official": true}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "OpenAI releases mcpfs demo mounting MCP servers as read-only filesystem",
+      "category": "tool_launch",
+      "event_time": "2026-12-05T23:19:00Z",
+      "primary_url": "https://github.com/openai/mcpfs/blob/main/README.md",
+      "facts": [
+        "mcpfs exposes one or more MCP servers as a read-only filesystem, mountable via Linux FUSE or virtio-fs.",
+        "Tools become executable Bash scripts; resources and skills become files.",
+        "mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/MojHnd/status/2129703235766063271", "author": "@MojHnd", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "issue-to-merge 0.2 adds autopilot for agent-driven issue to PR/merge",
+      "category": "tool_launch",
+      "event_time": "2026-12-06T22:09:45Z",
+      "primary_url": null,
+      "facts": [
+        "issue-to-merge 0.2 is available with the autopilot feature.",
+        "Create an issue and the pilot launches an agent session that takes it to a PR with green CI, or to merge if enabled for the repo, with the same controls as a manual session.",
+        "Today it works with Claude Code; more agents coming. Install via pipx."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/sosajseba/status/2129699845422387557", "author": "@sosajseba", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Codex CLI updates, shared limits, and capacity errors reported by users",
+      "category": "discussion",
+      "event_time": "2026-12-06T12:35:49Z",
+      "primary_url": null,
+      "facts": [
+        "Codex this week had 2 CLI releases, 2 global resets, and ChatGPT and Codex now share one limit.",
+        "CLI v0.174.0 (Dec 4) adds cloud chat start, Agent Command Center, /diff, and /status improvements.",
+        "Users report widespread 'Selected model is at capacity' errors with long retry waits despite unused quota."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/CodexUpdate/status/2129555410592141561", "author": "@CodexUpdate", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Discussions on AI coding agents producing sloppy code and workflow tips",
+      "category": "trend",
+      "event_time": "2026-12-06T22:01:40Z",
+      "primary_url": null,
+      "facts": [
+        "AI got better at coding. Its code got sloppier. Many bad coding habits show up more in today's models.",
+        "Plan first → let agents test their own work → lint against slop → review what matters.",
+        "Definition of slop: less effort spent making something than you ask the other person to spend understanding it."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Cinnabee96/status/2129697809393668169", "author": "@Cinnabee96", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Claude Code project structure tips for better agent performance",
+      "category": "discussion",
+      "event_time": "2026-12-06T18:26:08Z",
+      "primary_url": null,
+      "facts": [
+        "CLAUDE.md is loaded at the start of a session and provides important context about your project.",
+        "Keep main instructions concise; move detailed guidance into rules and skills, and give specialized tasks to agents.",
+        "MCP connects external tools; hooks enforce workflows; sub-agents handle specialized responsibilities."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/LearnWithBrij/status/2129643569757753825", "author": "@LearnWithBrij", "official": false}
+      ]
+    },
+    {
+      "id": 9,
+      "title": "WorktreeWise enables one-click launch of agent worktrees into Cursor or Claude Code",
+      "category": "tool_launch",
+      "event_time": "2026-12-06T22:01:06Z",
+      "primary_url": "https://www.worktreewise.com/ai-agents/git-worktrees",
+      "facts": [
+        "Dispatched an AI coding agent to work on an isolated branch? Launch worktrees directly into Cursor or Claude Code from WorktreeWise in one click."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/WorktreeWise_/status/2129697669115228487", "author": "@WorktreeWise_", "official": false}
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Community tips for repo-aware agent workflows to avoid productivity illusions",
+      "category": "trend",
+      "event_time": "2026-12-06T10:19:24Z",
+      "primary_url": null,
+      "facts": [
+        "Use a repo aware terminal or IDE agent so the model reads your actual file tree and git diff directly.",
+        "Force the model to write a plan and list affected files before editing a single line of code.",
+        "Start a fresh chat after every finished feature. Bloated context windows quietly make frontier models dumb."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ecstasycoffee/status/2129521078158704918", "author": "@ecstasycoffee", "official": false}
+      ]
+    }
+  ]
+}
