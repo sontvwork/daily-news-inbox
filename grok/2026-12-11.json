@@ -1,0 +1,122 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T05:25:38+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Claude Code 2.1.345 adds workflow resume and other improvements",
+      "category": "feature_update",
+      "event_time": "2026-12-10T12:00:00Z",
+      "primary_url": "https://code.claude.com/docs/en/changelog",
+      "facts": [
+        "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+        "Changed plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear",
+        "Added Shift-click to select text in fullscreen mode without dragging"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/cryptojezuz/status/2131150497495318946", "author": "@cryptojezuz", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Claude Duet exits research preview for Pro, Max, Ultra, and Team plans",
+      "category": "feature_update",
+      "event_time": "2026-12-10T00:00:00Z",
+      "primary_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "facts": [
+        "Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.",
+        "Available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/claudeai/status/2131090980371575010", "author": "@claudeai", "official": true}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Google AI Ultra pilot lets subscribers use Gemini 4 in third-party coding agents",
+      "category": "tool_launch",
+      "event_time": "2026-12-09T00:00:00Z",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "facts": [
+        "Starting today in a new pilot, Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 models directly inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "The pilot runs through January 9, 2027, and the allowance does not impact existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/soumya_chk/status/2130874210167963755", "author": "@soumya_chk", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "GitHub Copilot adds programmatic tool calling in public preview",
+      "category": "feature_update",
+      "event_time": "2026-12-10T00:00:00Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "facts": [
+        "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview.",
+        "Instead of returning to the model after every individual tool call, the model can write a short JavaScript program that Copilot runs through the run_program tool to chain dependent calls, loop over items, filter large outputs, and return only the final result."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/GHchangelog/status/2131116788653990270", "author": "@GHchangelog", "official": true},
+        {"url": "https://x.com/ZaGo0o0/status/2131140131562070320", "author": "@ZaGo0o0", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Claude launches unified changelog for apps, Claude Code, and Platform",
+      "category": "feature_update",
+      "event_time": "2026-12-10T16:23:47Z",
+      "primary_url": "https://claude.com/changelog",
+      "facts": [
+        "Claude now has a changelog. See what's new across the Claude apps, Claude Code, and the Claude Platform in one place. Filter by product or launch stage, or subscribe by RSS."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/claudeai/status/2131062331207569431", "author": "@claudeai", "official": true}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Claude Code 2.1.341 adds customHeadersHelper and sandbox changes",
+      "category": "feature_update",
+      "event_time": "2026-12-09T20:25:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "facts": [
+        "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "Changed sandboxed commands to no longer read saved SSH, cloud and similar logins by default; allow one with sandbox.filesystem.allowRead, or all with sandbox.credentials.preset set to \"none\"",
+        "Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open claude agents"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/cryptokoala_/status/2130885389741326394", "author": "@cryptokoala_", "official": false},
+        {"url": "https://x.com/Snak1i/status/2131151855799468378", "author": "@Snak1i", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "GitHub Copilot code review severity filters generally available",
+      "category": "feature_update",
+      "event_time": "2026-12-09T00:00:00Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "facts": [
+        "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.",
+        "Options include Show all comments (default), Show medium and high, and Show high only."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/2logics/status/2131143420399800719", "author": "@2logics", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Goose and Copilot CLI tested on 1,026 websites in agent benchmark",
+      "category": "case_study",
+      "event_time": "2026-12-10T20:28:00Z",
+      "primary_url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/goose-copilot-cli-claude-code-tested-on-1026-websites",
+      "facts": [
+        "Goose and Copilot CLI placed second and third of six AI agents on 1,026 websites. Four of the agents ran the same model, and the sites let some of them in far more often than others.",
+        "Copilot CLI averaged 46.1 out of 100 and Goose averaged 45.6, which put them just behind OpenCode at 46.6 and ahead of Claude Code at 44.9, Cursor at 44.2 and Codex CLI at 43.2."
+      ],
+      "x_posts": []
+    }
+  ]
+}
