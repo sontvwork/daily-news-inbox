@@ -1,0 +1,124 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "OpenAI launches GPT-6.3 Astra with native audio-video understanding and persistent mode in Codex",
+      "category": "model_infra",
+      "event_time": "2026-12-11T20:00:05Z",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "facts": [
+        "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together.",
+        "With GPT-6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day.",
+        "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/OpenAI/status/2131479599213351401", "author": "@OpenAI", "official": true},
+        {"url": "https://x.com/OpenAIDevs/status/2131497013447729453", "author": "@OpenAIDevs", "official": true},
+        {"url": "https://x.com/OpenAI/status/2131479151567843480", "author": "@OpenAI", "official": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Claude Code 2.1.346 adds macOS sandbox option for creating git repositories and OpenTelemetry enhancements",
+      "category": "feature_update",
+      "event_time": "2026-12-11T19:54:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "facts": [
+        "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+        "Changed results of background MCP tools over 50,000 characters to be saved to a file, to use less context; a tool can raise this with anthropic/maxResultSizeChars",
+        "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Khaled865412521/status/2131514102237274148", "author": "@Khaled865412521", "official": false},
+        {"url": "https://x.com/AI_lab_0358/status/2131504836709331424", "author": "@AI_lab_0358", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Codex CLI 0.177.0 adds Cloud plugin search and multi-conversation switching with preserved live output",
+      "category": "feature_update",
+      "event_time": "2026-12-11T00:32:00Z",
+      "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "facts": [
+        "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.",
+        "Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Codex_Changelog/status/2131194833381577072", "author": "@Codex_Changelog", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Open-source jcode Rust harness claims dramatically lower RAM and faster startup than Claude Code for multi-agent use",
+      "category": "tool_launch",
+      "event_time": "2026-12-11T21:10:03Z",
+      "primary_url": "https://github.com/1jehuang/jcode",
+      "facts": [
+        "A developer just open-sourced a coding agent harness that boots 245x faster than Claude Code. It's called jcode. You launch it and the first frame renders in 14 milliseconds. Claude Code takes 3,436.",
+        "One active session uses 27.8 MB of RAM. Claude Code uses 386.6. Run ten sessions in parallel and jcode holds at 117 MB while OpenCode swells to 3.2 GB."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/DailyAIObserver/status/2131496758412984458", "author": "@DailyAIObserver", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Developers discuss difficulty sharing context when switching between Claude Code and Codex due to usage limits",
+      "category": "discussion",
+      "event_time": "2026-12-11T19:59:05Z",
+      "primary_url": null,
+      "facts": [
+        "I switch between Claude Code and Codex whenever I hit usage limits, but neither knows what the other was working on."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/SaliuBesaa/status/2131478900639174863", "author": "@SaliuBesaa", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Google AI Ultra pilot lets subscribers use Gemini 4 models in seven third-party coding agents with separate quota",
+      "category": "feature_update",
+      "event_time": "2026-12-09T00:00:00Z",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "facts": [
+        "Starting today in a new pilot, Google AI Ultra subscribers get a separate monthly allowance to try Gemini 4 models directly inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "Ultra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps — with no impact on existing usage limits in Google Antigravity, the Gemini app, or Google AI Studio."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/akaicc_no1/status/2131514019291037868", "author": "@akaicc_no1", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Campfire tool enables side-by-side multi-agent races with Claude Code, Codex and others plus permission voting",
+      "category": "tool_launch",
+      "event_time": "2026-12-11T17:53:00Z",
+      "primary_url": null,
+      "facts": [
+        "Campfire runs Claude Code, Codex, Goose, Aider and OpenHands side by side in one browser tab instead of four terminal windows, with permission voting so a risky command needs majority approval or a 30 second timer runs out and blocks it."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/stretchcloud/status/2131447169727009203", "author": "@stretchcloud", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Claude Code 2.1.345 adds ability to resume failed or stopped workflows",
+      "category": "feature_update",
+      "event_time": "2026-12-10T22:04:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "facts": [
+        "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+        "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/sawast_lake/status/2131514448829686153", "author": "@sawast_lake", "official": false}
+      ]
+    }
+  ]
+}
