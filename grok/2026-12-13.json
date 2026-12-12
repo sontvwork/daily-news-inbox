@@ -1,0 +1,137 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "OpenAI launches GPT-6.3 Astra with persistent mode in Codex",
+      "category": "model_infra",
+      "event_time": "2026-12-11T19:11:38Z",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "facts": [
+        "GPT-6.3 Astra is rolling out starting today in ChatGPT and Codex for Plus, Pro, Business, Edu, and Enterprise users, and in the API as gpt-6.3-astra.",
+        "With GPT-6.3 Astra, persistent mode in Codex and the Responses API gives Astra more time to work on a single request, even for more than a day.",
+        "On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OpenAI/status/2131479599213351401",
+          "author": "@OpenAI",
+          "official": true
+        },
+        {
+          "url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+          "author": "@OpenAIDevs",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "GPT-6.3 Astra generally available in GitHub Copilot",
+      "category": "feature_update",
+      "event_time": "2026-12-11T00:00:00Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "facts": [
+        "GPT-6.3 Astra is now generally available in GitHub Copilot for Pro+, Max, Business, and Enterprise users.",
+        "In early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps.",
+        "In code review, it caught nearly twice as many real issues as GPT-6.1 Sol."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/github/status/2131552150849536035",
+          "author": "@github",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "GitHub Copilot adds decision models in public preview",
+      "category": "feature_update",
+      "event_time": "2026-12-12T00:00:00Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "facts": [
+        "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.",
+        "Decision models answer structured yes-no, multiple-choice, and scoring questions with probabilities for each answer in a single pass.",
+        "In the Copilot SDK, use the decisions.ask RPC to ask up to 32 structured questions over shared context in one request."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/Khaled865412521/status/2131876983181124075",
+          "author": "@Khaled865412521",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "DeepSeek Harness 0.3.0-rc.1 adds IM plugins and code review page",
+      "category": "tool_launch",
+      "event_time": "2026-12-12T00:00:00Z",
+      "primary_url": "https://github.com/deepseek-ai/deepseek-harness/tags",
+      "facts": [
+        "DeepSeek Harness 0.3.0-rc.1 is the first release candidate of the 0.3.0 series.",
+        "A new code review page gathers related pull requests in one place for agent collaboration.",
+        "An experimental IM plugin supports starting tasks through bots in QQ, Telegram, Feishu and Lark chats."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/2logics/status/2131868318659145915",
+          "author": "@2logics",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Developers share Claude Code multi-model advisor workflows",
+      "category": "discussion",
+      "event_time": "2026-12-12T21:54:58Z",
+      "primary_url": "https://code.claude.com/docs/en/advisor",
+      "facts": [
+        "You can set the advisor model with the /advisor command, advisorModel setting, or --advisor flag.",
+        "Sonnet main with Opus advisor is a common pairing where Sonnet handles routine work and escalates key decisions."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/xsmryze/status/2131870450107973841",
+          "author": "@xsmryze",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Qwen Code v0.29.10 released with Web Shell PR prioritization",
+      "category": "feature_update",
+      "event_time": "2026-12-12T05:17:00Z",
+      "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "facts": [
+        "Web Shell now lists active pull requests before merged or closed ones and promotes the newest active PR in summary badges.",
+        "Workspace extension declarations can now include non-sensitive defaults, applied on first load and kept on reinstall."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 7,
+      "title": "Community reports GPT-6.3 Astra performance on coding tasks",
+      "category": "discussion",
+      "event_time": "2026-12-12T22:24:15Z",
+      "primary_url": null,
+      "facts": [
+        "Users report using GPT-6.3 Astra for coding and design work after its release."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/ItsDupinder/status/2131877821333315636",
+          "author": "@ItsDupinder",
+          "official": false
+        }
+      ]
+    }
+  ]
+}
