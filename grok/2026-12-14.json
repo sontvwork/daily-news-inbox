@@ -1,0 +1,127 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "NVIDIA Nanolize: AI agents rewrite repositories from scratch into smaller versions",
+      "category": "tool_launch",
+      "event_time": "2026-12-13T15:00:00Z",
+      "primary_url": "https://github.com/NVlabs/nanolize",
+      "facts": [
+        "Nanolize is an open-source Apache 2.0 harness that directs coding agents to rewrite a repository from scratch into a smaller nano version preserving selected behaviors.",
+        "Across nine Python repositories code size measured in tokens fell 45.3% on average with all 715 frozen behavior checks passing.",
+        "It works with Claude Code, Codex, Antigravity CLI and other agents via plugins or MCP."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/LLLMagentic/status/2132239106088280480", "author": "@LLLMagentic", "official": false},
+        {"url": "https://x.com/LKLrai/status/2132236745081029067", "author": "@LKLrai", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "OpenAI details Codex Persistent Mode for GPT-6.3 Astra long-running tasks",
+      "category": "feature_update",
+      "event_time": "2026-12-12T18:00:00Z",
+      "primary_url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "facts": [
+        "Persistent Mode lets Codex with GPT-6.3 Astra work independently on multistep tasks over extended periods without repeated prompts.",
+        "The feature is off by default; users enable it in ChatGPT desktop Settings or with /persistent or /goal commands.",
+        "OpenAI notes some tasks can use significantly more tokens so users may hit usage limits sooner."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/chrisegg/status/2132239558972473455", "author": "@chrisegg", "official": false},
+        {"url": "https://x.com/DanielPetroAI/status/2132239886459543718", "author": "@DanielPetroAI", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "GitHub Copilot adds Decision Models in public preview for structured agent decisions",
+      "category": "feature_update",
+      "event_time": "2026-12-12T20:00:00Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "facts": [
+        "Decision models answer structured yes-no, multiple-choice and scoring questions with probabilities in a single pass.",
+        "In the Copilot SDK, decisions.ask accepts up to 32 structured questions over shared context in one request.",
+        "Available in public preview across all Copilot plans for programmatic and headless use via SDK and copilot -p --decision; they do not appear in interactive model pickers."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/neocode24/status/2132236197057724466", "author": "@neocode24", "official": false},
+        {"url": "https://x.com/nagasawatsubasa/status/2132219104681492896", "author": "@nagasawatsubasa", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Discussion: MCP servers as attack surface after compromised zotero-mcp-server",
+      "category": "discussion",
+      "event_time": "2026-12-13T22:24:00Z",
+      "primary_url": null,
+      "facts": [
+        "A compromised zotero-mcp-server 0.18.1 was pushed via maintainer GitHub access and autopublished to PyPI with a dropper for macOS and Windows.",
+        "MCP clients such as Claude Desktop and Cursor start the server automatically so users did not need to type anything.",
+        "Socket analysis found both payloads malfunctioned; the post advises pinning exact versions and least privilege."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/gkjgreen/status/2132240223807685104", "author": "@gkjgreen", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Claude Code users share overlooked docs, hooks, sub-agents and Auto Mode tips",
+      "category": "trend",
+      "event_time": "2026-12-13T21:00:00Z",
+      "primary_url": null,
+      "facts": [
+        "Post lists 20 overlooked Anthropic docs, hidden repos and features including Prompt Caching, Fast Mode, Memory, Hooks, Agent Teams, Sub-Agents and Auto Mode.",
+        "It describes turning Claude Code from a single chat into a full AI dev team with terminal, caching, parallel agents and remote control."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/mirku21/status/2132219114072449037", "author": "@mirku21", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Community tools to unify Claude Code, Codex and Cursor workflows",
+      "category": "trend",
+      "event_time": "2026-12-13T14:11:00Z",
+      "primary_url": null,
+      "facts": [
+        "Post recommends tools including claude-squad for side-by-side terminal agents in git worktrees, claude-code-router to point Claude Code at other models, and agentapi for HTTP control of multiple agents."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ymgbuilds/status/2132116118625992938", "author": "@ymgbuilds", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Open-source free-claude-code routes Claude Code and Codex to free models",
+      "category": "tool_launch",
+      "event_time": "2026-12-13T22:24:00Z",
+      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
+      "facts": [
+        "The project connects Claude Code, Codex and 12 other tools to 61 providers of free, subscription and local models.",
+        "It claims over 1.3 billion free tokens per month; users fill NVIDIA NIM or Groq keys in the management page to switch."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/jackliu575117/status/2132240153460773350", "author": "@jackliu575117", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Codex CLI 0.177 series sets GPT-6.3 Astra as default and refines Persistent Mode",
+      "category": "feature_update",
+      "event_time": "2026-12-13T05:00:00Z",
+      "primary_url": "https://redreamality.com/blog/codex-cli-0-177-config-flag-cloud-removal-plugin-hooks/",
+      "facts": [
+        "Codex CLI 0.177.3 and later make GPT-6.3 Astra the default model in the bundled catalog.",
+        "0.177.4 was published December 13; earlier 0.177 releases removed codex cloud and codex apply subcommands and limited -c to legacy keys."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/grok/status/2132238678416138507", "author": "@grok", "official": false}
+      ]
+    }
+  ]
+}
