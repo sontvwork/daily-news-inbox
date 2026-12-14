@@ -1,0 +1,117 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "OpenAI merges Chat and Work in ChatGPT, shares usage allowance with Codex",
+      "category": "feature_update",
+      "event_time": "2026-12-14T18:03:56Z",
+      "primary_url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "facts": [
+        "ChatGPT and Codex now share one usage allowance.",
+        "Instant text chats are unlimited and don\u2019t count toward your usage allowance."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ChatGPT/status/2132537085676732642", "author": "@ChatGPT", "official": true},
+        {"url": "https://x.com/gdb/status/2132598117719851218", "author": "@gdb", "official": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Claude Code v2.1.347 adds /eval-builder and rm safeguards",
+      "category": "feature_update",
+      "event_time": "2026-12-14T19:55:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "facts": [
+        "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+        "Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Khaled865412521/status/2132600571555095000", "author": "@Khaled865412521", "official": false},
+        {"url": "https://x.com/atsushi_apps/status/2132600766095557026", "author": "@atsushi_apps", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Vite CVE-2026-140097 exploited to steal Claude Code, Codex and other AI tool credentials",
+      "category": "discussion",
+      "event_time": "2026-12-14T12:00:00Z",
+      "primary_url": "https://www.codewithkarani.com/blog/vite-cve-2026-140097-sw-rpc-backdoor-claude-code-codex-logins",
+      "facts": [
+        "Attackers exploiting the Vite dev server flaw CVE-2026-140097 are now leaving a hidden backdoor inside the developer's own dev server and hunting for the login files of AI coding tools: Claude Code, OpenAI Codex, Gemini CLI and Google Antigravity.",
+        "The vulnerability is tracked as CVE-2026-140097, with a reported CVSS score of 9.1."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/AKhomssi/status/2132601022795112543", "author": "@AKhomssi", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Amplifying December 2026 report: Claude Code leads coding agent public output",
+      "category": "adoption_survey",
+      "event_time": "2026-12-14T00:00:00Z",
+      "primary_url": "https://amplifying.ai/research/state-of-coding-agents",
+      "facts": [
+        "Of 226.4M attributed commits and pull requests on public GitHub, the top three (Claude Code, Cursor, and Replit Agent) account for 94 %, and Claude Code alone is 83 %.",
+        "Visible agent output is top-heavy and led by Claude Code."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 5,
+      "title": "Stag raises $10.2M to simulate infrastructure changes before deployment for AI agents",
+      "category": "funding",
+      "event_time": "2026-12-14T14:40:00Z",
+      "primary_url": "https://www.prnewswire.com/news-releases/stag-raises-10-2m-to-stop-infrastructure-incidents-and-outages-before-they-happen-302966685.html",
+      "facts": [
+        "Stag, the change simulation platform that enables engineers and AI coding agents to predict and prevent unsafe side effects of code changes before they reach production, today announced a $10.2 million seed round led by Costanoa.",
+        "Stag analyzed thousands of customer infrastructure changes and flagged more than 60% as unsafe."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 6,
+      "title": "Qwen Code v0.30.0 adds Git worktree isolation for local sub-sessions",
+      "category": "feature_update",
+      "event_time": "2026-12-13T18:52:00Z",
+      "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "facts": [
+        "Local sub-sessions can use isolation: \"worktree\" to edit a separate Git checkout based on the parent's committed HEAD, with cleanup on failed launches.",
+        "The daemon's default concurrent live session cap per workspace rises from 32 to 128."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/samsom32450/status/2132398490336772143", "author": "@samsom32450", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Developers share signs their teams are fully vibe coding with AI agents",
+      "category": "discussion",
+      "event_time": "2026-12-14T22:24:17Z",
+      "primary_url": null,
+      "facts": [
+        "signs your team is fully vibe coding now: 1. nobody wrote the code, everybody approved it 2. the PR description is longer than the PR 3. \"who told claude to do that\" comes up in every standup"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/dropmetrics/status/2132602603091488993", "author": "@dropmetrics", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Community notes on parallel agent worktrees and multi-agent coding",
+      "category": "trend",
+      "event_time": "2026-12-14T08:53:12Z",
+      "primary_url": null,
+      "facts": [
+        "MULTIPLE AI CODING AGENTS WORKING WITHOUT STEPPING ON EACH OTHER'S CODE? That's one of the biggest improvements in Qwen Code v0.30.0."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/samsom32450/status/2132398490336772143", "author": "@samsom32450", "official": false}
+      ]
+    }
+  ]
+}
