@@ -1,0 +1,114 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Sakana AI open-sources Sakana Code coding agent with Fugu Max v2",
+      "category": "tool_launch",
+      "event_time": "2026-12-15T01:43:36Z",
+      "primary_url": "https://sakana.ai/sakana-code-release/",
+      "facts": [
+        "Sakana AI is releasing Sakana Code, a high-performance, extensible open-source coding agent, alongside Fugu Max v2, its next-generation orchestration model.",
+        "The core engine and CLI of Sakana Code are available on GitHub under the Apache 2.0 license, with a desktop application for macOS and CLI for macOS and Linux.",
+        "Fugu Max v2 is priced at $1.0/$4.5/$0.1 per 1M input/output/cached tokens and is configured as the default model."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/SakanaAILabs/status/2132652765755359386", "author": "@SakanaAILabs", "official": true},
+        {"url": "https://x.com/SakanaAILabs/status/2132653434994331760", "author": "@SakanaAILabs", "official": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Freebuff raises $15M for ad-supported free AI coding tools and assistant",
+      "category": "funding",
+      "event_time": "2026-12-15T14:00:00Z",
+      "primary_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "facts": [
+        "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding.",
+        "The app has surpassed 1 million users and is seeing a $7.5 million annual run rate, with 10% week-over-week growth.",
+        "Unlike competitors, Freebuff uses text ads to pay for model usage instead of subscriptions or requiring users to pay for API access."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/MikeNashX/status/2132961501040275876", "author": "@MikeNashX", "official": false},
+        {"url": "https://x.com/AIFutureWire/status/2132945830126772659", "author": "@AIFutureWire", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Claude Code adds voice conversations in beta on web and desktop",
+      "category": "feature_update",
+      "event_time": "2026-12-15T21:31:14Z",
+      "primary_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "facts": [
+        "You can now have a voice conversation with Claude in Claude Code on web and desktop.",
+        "Select Talk to Claude in a session to start. Claude Code keeps the conversation going, doing what you ask and reporting back.",
+        "Voice works in cloud and local sessions, and it's in beta on Pro, Max, Ultra, and Team plans."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ClaudeDevs/status/2132951643415367772", "author": "@ClaudeDevs", "official": true}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "GitHub Noodles technical preview: shared workspace for humans and coding agents",
+      "category": "tool_launch",
+      "event_time": "2026-12-15T16:00:42Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "facts": [
+        "GitHub Noodles is now in technical preview by invitation. A noodle is a living workspace on GitHub built for humans and coding agents working together.",
+        "Your notes, prototypes, whiteboards, decisions, and checklists live next to your repositories.",
+        "Local agents connect through the Noodles plugin, which includes a Model Context Protocol (MCP) server, tools, and skills."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/GHchangelog/status/2132868461126619298", "author": "@GHchangelog", "official": true}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Meesho uses GPT-6.1 Sol and Codex SDK to auto-approve low-risk pull requests",
+      "category": "case_study",
+      "event_time": "2026-12-15T00:00:00Z",
+      "primary_url": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+      "facts": [
+        "Meesho built mReview with GPT-6.1 Sol and the Codex SDK to catch problems while developers are still working on a change.",
+        "mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved.",
+        "When it's uncertain, it assigns a higher risk level so an engineer can take a closer look."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/markfenner/status/2132962743284060392", "author": "@markfenner", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Codex CLI 0.178.0 defaults to GPT-6.3 Astra and adds /goal and /persistent",
+      "category": "feature_update",
+      "event_time": "2026-12-15T22:18:20Z",
+      "primary_url": null,
+      "facts": [
+        "New chats default to GPT-6.3 Astra for eligible consumer and business accounts; \"Try in this thread\" switches without changing your saved default.",
+        "/goal and /persistent land in the TUI; Tab steers the current turn even while it sleeps.",
+        "/status shows monthly spending for supported providers and gateways, with warnings at 70% and 85% of your limit."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/CodexReleases/status/2132963496392261881", "author": "@CodexReleases", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "JetBrains details Air agentic experience now in 2026.3 IDEs",
+      "category": "feature_update",
+      "event_time": "2026-12-15T00:00:00Z",
+      "primary_url": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+      "facts": [
+        "In November, its agentic experience became part of JetBrains IDEs with the 2026.3 release, with nothing extra to install.",
+        "Right in your IDE, you can bring your own agent and subscription, including any agent that supports ACP, run several agents in parallel, and check their work next to your code.",
+        "The same release moved the built-in terminal to libghostty, so terminal agents like Claude Code and Codex now run in JetBrains IDEs just as they do in a standalone terminal."
+      ],
+      "x_posts": []
+    }
+  ]
+}
