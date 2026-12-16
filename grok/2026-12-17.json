@@ -1,0 +1,124 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:30:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Claude Code adds voice conversations in beta on web and desktop",
+      "category": "feature_update",
+      "event_time": "2026-12-15T00:00:00Z",
+      "primary_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "facts": [
+        "You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra, and Team plans.",
+        "Select Talk to Claude in a session to start. Claude Code keeps the conversation going, doing what you ask and reporting back.",
+        "Voice works in cloud and local sessions."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Moon_Dog_Games/status/2133321826537267352", "author": "@Moon_Dog_Games", "official": false},
+        {"url": "https://x.com/0xGky/status/2133326804882506061", "author": "@0xGky", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Google Antigravity available for Workspace accounts without separate Cloud project",
+      "category": "feature_update",
+      "event_time": "2026-12-15T00:00:00Z",
+      "primary_url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+      "facts": [
+        "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required.",
+        "Developers can sign in with their Workspace accounts using the Antigravity desktop app (version 2.41.1 or higher), the Antigravity CLI (version 1.5.31 or higher), or supported IDE extensions."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/antigravity/status/2132979003937968482", "author": "@antigravity", "official": true}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "GitHub Copilot app supports interactive MCP Apps in public preview",
+      "category": "feature_update",
+      "event_time": "2026-12-16T00:00:00Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "facts": [
+        "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
+        "When a tool from a connected server returns an MCP App, you might use it to explore a chart, inspect a dashboard, or fill out a form."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/GHchangelog/status/2133249576685453768", "author": "@GHchangelog", "official": true}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Factory launches Workstreams for fleets of AI coding agents",
+      "category": "tool_launch",
+      "event_time": "2026-12-15T00:00:00Z",
+      "primary_url": "https://docs.factory.com/workstreams/overview",
+      "facts": [
+        "Workstreams is generally available on every Factory plan.",
+        "Give a fleet of agents a goal to own. An orchestrator splits the work, keeps the agents coordinated, keeps what they learn, and brings the work back as pull requests."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/jdm766/status/2133073926423302537", "author": "@jdm766", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Cinetic v3 motion design skill released for Codex and Claude Code",
+      "category": "tool_launch",
+      "event_time": "2026-12-16T15:27:00Z",
+      "primary_url": "https://github.com/Leonxlnx/cinetic/releases/latest",
+      "facts": [
+        "Cinetic v3 is a motion design skill for coding agents.",
+        "Cinetic v3 brings motion design to coding agents. Start with a brief. Studio helps the agent plan a sequence, animate the artwork, time it to music and check the export."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/LexnLin/status/2133244776971698626", "author": "@LexnLin", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Context Mode plugin gains traction for reducing coding agent context use",
+      "category": "trend",
+      "event_time": "2026-12-16T00:00:00Z",
+      "primary_url": "https://github.com/mksglu/context-mode",
+      "facts": [
+        "Free, local plugin that keeps tool output out of your coding agent's context window.",
+        "41K GitHub stars · 1.2M npm downloads"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/heyrimsha/status/2133154678095679585", "author": "@heyrimsha", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Hermes Agent gets official mobile app from Nous Research",
+      "category": "feature_update",
+      "event_time": "2026-12-16T00:00:00Z",
+      "primary_url": null,
+      "facts": [
+        "On 16 December, Hermes Agent got an official phone app from Nous Research, on iOS and Android.",
+        "Free if you run Hermes on your own machine. Connects over home Wi-Fi, Tailscale or SSH."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/PixelShipper/status/2133326387024982346", "author": "@PixelShipper", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Developers report high Codex usage after OpenAI Chat/Work merge",
+      "category": "discussion",
+      "event_time": "2026-12-16T00:00:00Z",
+      "primary_url": null,
+      "facts": [
+        "Codex usage is extremely high, for tasks that didn't take that many tokens before.",
+        "Advertised 3x runway, measured ~1x before the merge and half of that after."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/BrandonOnX/status/2133324580249108725", "author": "@BrandonOnX", "official": false},
+        {"url": "https://x.com/wladefant/status/2133308636420317643", "author": "@wladefant", "official": false}
+      ]
+    }
+  ]
+}
