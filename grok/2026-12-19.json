@@ -1,0 +1,128 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Google launches Gemini Helium for high-volume coding and parallel subagents",
+      "category": "model_infra",
+      "event_time": "2026-12-18T16:00:00Z",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "facts": [
+        "At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens.",
+        "In our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+        "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/GoogleAI/status/2133964671229026316", "author": "@GoogleAI", "official": true},
+        {"url": "https://x.com/GoogleDeepMind/status/2133963958016999919", "author": "@GoogleDeepMind", "official": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "OpenAI study finds researchers often cannot identify Codex research design decisions",
+      "category": "trend",
+      "event_time": "2026-12-18T20:01:49Z",
+      "primary_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "facts": [
+        "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+        "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+        "Codex disclosed just under half of the decisions it made in its final answer."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/OpenAI/status/2134016302587035725", "author": "@OpenAI", "official": true}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Claude Code v2.1.353 makes MCP server skills generally available",
+      "category": "feature_update",
+      "event_time": "2026-12-18T20:34:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "facts": [
+        "Skills from MCP servers are now generally available",
+        "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+        "Added ctrl+x d to deny a blocked site or command and go on to the next prompt"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ClaudeCodeLog/status/2134029995257254052", "author": "@ClaudeCodeLog", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Claude Code v2.1.352 adds stacked branch code review and MCP parameter rules",
+      "category": "feature_update",
+      "event_time": "2026-12-17T18:35:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "facts": [
+        "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request",
+        "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)",
+        "Added sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports"
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ClaudeCodeLog/status/2133636408631816447", "author": "@ClaudeCodeLog", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "OpenAI Codex CLI 0.179.0 adds focus shortcut and stricter sandbox retry approvals",
+      "category": "feature_update",
+      "event_time": "2026-12-17T22:51:00Z",
+      "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "facts": [
+        "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft.",
+        "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable.",
+        "Require separate approval when retrying a sandboxed command without sandbox restrictions."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/Codex_Changelog/status/2133699684711751878", "author": "@Codex_Changelog", "official": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Claude Code Projects gain voice calls, higher storage, and improved notifications",
+      "category": "feature_update",
+      "event_time": "2026-12-18T20:34:13Z",
+      "primary_url": null,
+      "facts": [
+        "You can now talk to your projects! Start a call and ask for anything you’d type. Claude does the work while you keep talking and tells you what came back.",
+        "Projects now have 5x the storage on Max, Ultra, Team, and Enterprise, up from 10 GB to 50 GB each.",
+        "Notifications now tell you which thread they’re from and what it’s asking."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ClaudeDevs/status/2134024457635373324", "author": "@ClaudeDevs", "official": true}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Spotify shares Xirp 101 demo for managing multi-agent coding sessions",
+      "category": "tool_launch",
+      "event_time": "2026-12-18T12:23:31Z",
+      "primary_url": "https://portal.spotify.com/blog/introducing-xirp",
+      "facts": [
+        "Xirp brings your AI coding tools into one workspace that knows your code: shared sessions, institutional memory, and knowledge that builds up over time.",
+        "It's battle-tested at Spotify."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/SpotifyEng/status/2133900967263301836", "author": "@SpotifyEng", "official": true}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "DecagonAI engineer demonstrates multi-round self-review skill in Claude Code",
+      "category": "case_study",
+      "event_time": "2026-12-18T22:23:22Z",
+      "primary_url": null,
+      "facts": [
+        "If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.",
+        "Here’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/ClaudeDevs/status/2134051927558324657", "author": "@ClaudeDevs", "official": true}
+      ]
+    }
+  ]
+}
