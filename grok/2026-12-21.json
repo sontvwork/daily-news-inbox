@@ -1,0 +1,126 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:28:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Lex Fridman podcast with Claude Code lead Boris Cherny and platform engineer Katelyn Lesse",
+      "category": "discussion",
+      "event_time": "2026-12-20T21:29:11Z",
+      "primary_url": "https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/",
+      "facts": [
+        "Boris Cherny leads Claude Code and Katelyn Lesse leads Claude platform engineering at Anthropic.",
+        "The conversation covers Claude writing 100% of Claude Code, strategies of working with Claude, 10x to 100x programming productivity gains, multi-agent AI systems, and harness engineering.",
+        "Boris stated that Claude writes 100% of the actual code writing on Claude Code."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/lexfridman/status/2134763065577017570", "author": "@lexfridman", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Google open-sources SpannerCG code graph to cut AI coding agent token use by up to 50%",
+      "category": "tool_launch",
+      "event_time": "2026-12-19T00:00:00Z",
+      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "facts": [
+        "SpannerCG is an open-source code-graph indexer and MCP tool that builds code graphs of repositories on Spanner.",
+        "Based on benchmarks with large multi-file repositories, SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls.",
+        "It connects natively via MCP to Claude Code, Google Antigravity, and OpenAI Codex, with source files remaining in the customer's environment."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/karasan_itips/status/2134774757786796407", "author": "@karasan_itips", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Claude Code v2.1.353: MCP server skills generally available and new terminal features",
+      "category": "feature_update",
+      "event_time": "2026-12-18T20:34:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "facts": [
+        "Skills from MCP servers are now generally available.",
+        "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn.",
+        "Added ctrl+x d to deny a blocked site or command and go on to the next prompt; added retirement warnings for Claude Opus 4.1."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/hideki_codes/status/2134776461148237851", "author": "@hideki_codes", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Google Antigravity adds custom UI themes via /theme and expands Remote Agents to free tier",
+      "category": "feature_update",
+      "event_time": "2026-12-19T19:43:48Z",
+      "primary_url": "https://antigravity.google/docs/themes/",
+      "facts": [
+        "Antigravity App (v2.42.0+) loads custom UI themes from enabled global plugins, with /theme to scaffold, preview, and package a custom theme plugin.",
+        "Custom themes support light and dark palettes, Prism syntax highlighting overrides, and optional wallpapers for Home and Chat views.",
+        "Remote Agents are being made available to all free, plus, and pro trial users, allowing cloud environments that keep working when the computer is off."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/antigravity/status/2134374189876367820", "author": "@antigravity", "official": true}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Gemini Helium rolls out in Google Antigravity for faster execution and subagent tasks",
+      "category": "model_infra",
+      "event_time": "2026-12-18T00:00:00Z",
+      "primary_url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity/",
+      "facts": [
+        "Gemini Helium is rolling out in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and parallel subagent tasks.",
+        "It leads its efficiency class on the updated Artificial Analysis Intelligence Index (v5.1) with a score of 55 at Extra High.",
+        "Orchestrator now supports Gemini Helium as an executor model."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 6,
+      "title": "Codex CLI 0.179.0 requires separate approval for unsandboxed retries and adds UI shortcuts",
+      "category": "feature_update",
+      "event_time": "2026-12-17T22:51:00Z",
+      "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "facts": [
+        "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft.",
+        "Require separate approval when retrying a sandboxed command without sandbox restrictions.",
+        "Preserve read-only sandbox restrictions when accessing directories through symlinks."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/themuscleai/status/2134772536327942654", "author": "@themuscleai", "official": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Developers discuss agent-generated code review habits and risks of multi-file rewrites",
+      "category": "discussion",
+      "event_time": "2026-12-20T09:30:47Z",
+      "primary_url": null,
+      "facts": [
+        "One shared tip is to scope prompts to one module boundary and never approve cleanup refactors inside unrelated files.",
+        "Another is to read the diff's edge cases, error paths, and null guards before reading the happy path."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/prismbrieff/status/2134582274146328580", "author": "@prismbrieff", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Cohere launches North Code for running coding agents with optional security review",
+      "category": "tool_launch",
+      "event_time": "2026-12-20T18:16:55Z",
+      "primary_url": null,
+      "facts": [
+        "Cohere has launched North Code so engineering teams can run coding agents on the model they choose, with an optional security review before each merge.",
+        "Inside Cohere, engineers used it more than 3x as much as their previous most-used coding tool.",
+        "Agents build and review code, and Cohere's own unreleased cyber model can check each pull request."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/aidevnewss/status/2134714681642381413", "author": "@aidevnewss", "official": false}
+      ]
+    }
+  ]
+}
