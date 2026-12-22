@@ -1,0 +1,142 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "category": "model_infra",
+      "event_time": "2026-12-21T00:00:00Z",
+      "primary_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "facts": [
+        "Claude Opus 5.6 and Claude Sonnet 5.6 are now available, and they improve on Opus 5.5 and Sonnet 5.5 in coding and professional work.",
+        "Opus 5.6 can work for hours with little steering on complex jobs, like auditing a large codebase or tracing an outage to its root cause.",
+        "On the Claude Platform, use claude-opus-5-6 and claude-sonnet-5-6, at the same input and output token prices as the 5.5 models."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/claudeai/status/2135145214217965960",
+          "author": "@claudeai",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Claude Code v2.1.354 makes Opus 5.6 and Sonnet 5.6 the defaults",
+      "category": "feature_update",
+      "event_time": "2026-12-21T19:35:00Z",
+      "primary_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "facts": [
+        "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+        "Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+        "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2135100866994581575",
+          "author": "@ClaudeCodeLog",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "OpenAI launches Voyager program with GPT-Ada for partners",
+      "category": "model_infra",
+      "event_time": "2026-12-21T21:08:00Z",
+      "primary_url": "https://openai.com/index/voyager/",
+      "facts": [
+        "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+        "The first model we’re making available through Voyager is GPT-Ada.",
+        "It has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OpenAI/status/2135495906405532006",
+          "author": "@OpenAI",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Claude Code creator Boris Cherny declares software singularity",
+      "category": "trend",
+      "event_time": "2026-12-21T23:47:00Z",
+      "primary_url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "facts": [
+        "We are entering the software singularity: the point at which software becomes faster to build than to plan.",
+        "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year.",
+        "At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/bcherny/status/2135160262756123032",
+          "author": "@bcherny",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Claude 3D Builds beta for designing physical objects",
+      "category": "tool_launch",
+      "event_time": "2026-12-21T00:00:00Z",
+      "primary_url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "facts": [
+        "Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.",
+        "Claude 3D Builds is available in beta on Pro, Max, and Ultra plans, on the web, in the desktop app, and on iOS and Android.",
+        "Export STL or 3MF files for 3D printing, or a STEP file for other CAD software."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/claudeai/status/2135497814029594905",
+          "author": "@claudeai",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Google Antigravity Remote Agents available on all individual plans",
+      "category": "feature_update",
+      "event_time": "2026-12-20T00:00:00Z",
+      "primary_url": "https://antigravity.google/docs/remote-agents/",
+      "facts": [
+        "Antigravity Remote Agents run your agent sessions and tools in an isolated, Google-managed cloud environment rather than on your local machine.",
+        "Because execution happens in the cloud, Remote Agents keep working on long-running tasks even when you close your browser, put your laptop to sleep, or switch between desktop and mobile devices.",
+        "Personal Google Accounts: Free, Google AI Plus, Google AI Pro, and Google AI Ultra."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/AI_DVD6/status/2135498867399385255",
+          "author": "@AI_DVD6",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Malicious agent skills flood skills.sh leaderboards",
+      "category": "discussion",
+      "event_time": "2026-12-21T00:00:00Z",
+      "primary_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "facts": [
+        "We found more than 8,000 skills that use this to drop a Windows information stealer, and, more importantly, a campaign that targets the place where people find skills: the skills.sh directory.",
+        "About 10,000 malicious skills in total, made up of 3,778 fake skills on 33 free surge.sh sites... and 6,247 skills in 488 GitHub -kit repositories.",
+        "Each skill tells the agent to run a script on install. The script unpacks a hidden payload that downloads and runs a Windows executable."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/bobopig57/status/2135088341729378508",
+          "author": "@bobopig57",
+          "official": false
+        }
+      ]
+    }
+  ]
+}
