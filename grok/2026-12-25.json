@@ -1,0 +1,158 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:27:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Mistral releases improved harness for Vibe coding agent",
+      "category": "feature_update",
+      "event_time": "2026-12-24T14:56:04Z",
+      "primary_url": null,
+      "facts": [
+        "One week after Mistral 5, we are releasing a better harness for Vibe.",
+        "Nano: 31 \u2192 42",
+        "Flash: 43 \u2192 47",
+        "Scores on the Artificial Analysis Coding Agent Index."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/MistralAI/status/2136113685974421903",
+          "author": "@MistralAI",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "OpenAI adds sound generation to ChatGPT and Codex",
+      "category": "feature_update",
+      "event_time": "2026-12-24T00:21:15Z",
+      "primary_url": "https://deploymentsafety.openai.com/sound",
+      "facts": [
+        "We’ve improved sound generation in ChatGPT and Codex.",
+        "Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.",
+        "Sound generation is available on desktop and web for all paid ChatGPT plans."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2135893542556123305",
+          "author": "@OpenAIDevs",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Claude Code v2.1.358 improves Windows auto mode rm checks",
+      "category": "feature_update",
+      "event_time": "2026-12-24T12:45:00Z",
+      "primary_url": "https://code.claude.com/docs/en/changelog.md",
+      "facts": [
+        "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/uehaj/status/2136220806892134561",
+          "author": "@uehaj",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "OpenAI adds three prebuilt Agents API templates for CI, code review and security",
+      "category": "feature_update",
+      "event_time": "2026-12-23T19:46:38Z",
+      "primary_url": null,
+      "facts": [
+        "Our engineers built internal agents to review pull requests and track down flaky tests.",
+        "We’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+          "author": "@OpenAIDevs",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Factory acquires Composite to extend Droid agents beyond codebases",
+      "category": "funding",
+      "event_time": "2026-12-23T17:02:06Z",
+      "primary_url": "https://factory.com/news/composite",
+      "facts": [
+        "Today we’re excited to announce that Factory has acquired Composite.",
+        "Composite co-founder Charlie Deane and his team are joining Factory to help our Droids work across the entire computer, not just the codebase."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/factory/status/2135783027892732164",
+          "author": "@factory",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "GitHub Copilot for JetBrains adds cron automations and assisted approvals",
+      "category": "feature_update",
+      "event_time": "2026-12-24T19:45:07Z",
+      "primary_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "facts": [
+        "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains.",
+        "You can use a cron trigger to schedule a task at specific times, and stop an active run from its run details.",
+        "Assisted approvals are now generally available for Copilot agent sessions."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/GHchangelog/status/2136186428954419257",
+          "author": "@GHchangelog",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Greptile launches v6 code reviewer with higher bug catch rates",
+      "category": "tool_launch",
+      "event_time": "2026-12-23T19:00:00Z",
+      "primary_url": "https://www.greptile.com/blog/greptile-v6",
+      "facts": [
+        "Today, we're introducing Greptile v6, our most powerful code reviewer yet.",
+        "Greptile v6 Apex catches 83.3% of critical and severe bugs on Validation Bench with 81.5% precision.",
+        "At just $1 per review, Greptile v6 Base catches 69.8% of critical and severe bugs."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/LatentSpace/status/2136183398964322809",
+          "author": "@LatentSpace",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Boris Cherny shares updated Claude Code workflow emphasizing cloud and auto mode",
+      "category": "discussion",
+      "event_time": "2026-12-24T03:47:24Z",
+      "primary_url": null,
+      "facts": [
+        "Boris Cherny created Claude Code, and he barely uses the CLI anymore.",
+        "Use Projects to orchestrate subagents. You step in only when Claude needs help.",
+        "Run everything in the cloud. Agents can keep going for days with your laptop closed."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/hqmank/status/2135945410934120535",
+          "author": "@hqmank",
+          "official": false
+        }
+      ]
+    }
+  ]
+}
