@@ -140,19 +140,6 @@
           "official": false
         }
       ]
-    },
-    {
-      "id": 8,
-      "title": "Codex alpha.32 adds live turn steering and explicit Python SDK failures",
-      "category": "feature_update",
-      "event_time": "2026-12-27T20:21:00Z",
-      "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
-      "facts": [
-        "run() and runStreamed() now provide an ActiveTurn handle through onTurnStarted, allowing callers to send corrections without starting another turn.",
-        "The Python SDK adds a shared reader-writer ToolLock, isolated tool jobs, mid-turn model switching, and in-process MCP hosting for concurrent agent workloads.",
-        "Both sync and async stream_text() now raise TurnFailedError when a turn fails instead of ending silently, including failures after partial output."
-      ],
-      "x_posts": []
     }
   ]
 }
