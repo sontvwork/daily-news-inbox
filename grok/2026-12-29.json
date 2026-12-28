@@ -1,0 +1,158 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "OpenAI Codex Cloud adds live iPhone and iPad app previews",
+      "category": "feature_update",
+      "event_time": "2026-12-28T18:38:40Z",
+      "primary_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "facts": [
+        "You can now build and preview iPhone apps from your iPhone. On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.",
+        "The previews are available to ChatGPT Plus, Pro, and Business users with Codex Cloud access.",
+        "The preview runs in a browser and supports a subset of Apple’s SwiftUI. Opening the private link in your chat won’t install the app on your iPhone. You’ll still need a Mac running Xcode to build, sign, and install the native app."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+          "author": "@OpenAIDevs",
+          "official": true
+        },
+        {
+          "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
+          "author": "@OpenAIDevs",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "AWS previews Amazon Bedrock Managed Agents for OpenAI running Codex harness",
+      "category": "tool_launch",
+      "event_time": "2026-12-28T00:00:00Z",
+      "primary_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "facts": [
+        "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control.",
+        "BMA runs OpenAI’s Codex harness on Amazon Bedrock.",
+        "There is no separate charge to use BMA in preview. You pay for the OpenAI model inference and for the AWS resources your agents use at their standard rates."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/95endless_rain/status/2137675871385502072",
+          "author": "@95endless_rain",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Business Insider: AI coding agents went mainstream in 2026, 2027 to be more disruptive",
+      "category": "trend",
+      "event_time": "2026-12-28T10:30:00Z",
+      "primary_url": "https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12",
+      "facts": [
+        "In 2026, coding agents went mainstream inside tech companies, investigating software bugs, mapping codebases, writing fixes, running tests, opening pull requests, and in some cases, orchestrating other AI agents.",
+        "Among its users, the share of agent-generated code changes accepted without a separate manual review step rose from 7% at the start of the year to 36.3% by mid-May.",
+        "At Uber, for example, more than 70% of pull requests were attributed to local or cloud agents by August."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/BusinessInsider/status/2137672455732777048",
+          "author": "@BusinessInsider",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Google AI Studio to allow free deploys from coding agents including Codex and Claude Code",
+      "category": "feature_update",
+      "event_time": "2026-12-27T17:22:11Z",
+      "primary_url": null,
+      "facts": [
+        "You will soon be able to deploy to @GoogleAIStudio from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!!",
+        "Stay tuned, in early access testing now, but can't wait for this to land."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+          "author": "@OfficialLoganK",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Hermes Agent v1.1.2 stable release rolls up 343 PRs",
+      "category": "feature_update",
+      "event_time": "2026-12-27T02:40:00Z",
+      "primary_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "facts": [
+        "Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel.",
+        "Measured at commit d8778557d325, the window since v1.1.1 contains 1,128 non-merge commits across 2,583 changed files (+144,361 / −38,416), 343 merged PRs and 169 closed issues.",
+        "Also in the window: version history for files in Desktop with preview, compare and restore; group chats across machines with no setup; a review dialog for pending memory changes."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/HermesWatcher/status/2137670017646997689",
+          "author": "@HermesWatcher",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Cycode report: 64% of orgs confirmed AI-related security incidents",
+      "category": "adoption_survey",
+      "event_time": "2026-12-28T15:00:00Z",
+      "primary_url": "https://securitybrief.ca/story/cycode-warns-ai-coding-tools-are-fuelling-security-risks",
+      "facts": [
+        "Its survey found that 64% of organisations had confirmed an AI-related security incident in the past two years.",
+        "80% of respondents saying they do not have full visibility into how AI is used across development.",
+        "Among the incidents cited, 20% of organisations said an AI coding agent had installed a malicious package. Another 48% reported a confirmed or suspected unintended agent change to their development pipeline or infrastructure."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/CycodeHQ/status/2137564245864657263",
+          "author": "@CycodeHQ",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Claude Code on the web and Cowork outage left some cloud session files missing or damaged",
+      "category": "discussion",
+      "event_time": "2026-12-27T11:21:30Z",
+      "primary_url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "facts": [
+        "The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result.",
+        "Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/elvismei627/status/2137674585445216406",
+          "author": "@elvismei627",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Codex alpha.32 adds live turn steering and explicit Python SDK failures",
+      "category": "feature_update",
+      "event_time": "2026-12-27T20:21:00Z",
+      "primary_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "facts": [
+        "run() and runStreamed() now provide an ActiveTurn handle through onTurnStarted, allowing callers to send corrections without starting another turn.",
+        "The Python SDK adds a shared reader-writer ToolLock, isolated tool jobs, mid-turn model switching, and in-process MCP hosting for concurrent agent workloads.",
+        "Both sync and async stream_text() now raise TurnFailedError when a turn fails instead of ending silently, including failures after partial output."
+      ],
+      "x_posts": []
+    }
+  ]
+}
