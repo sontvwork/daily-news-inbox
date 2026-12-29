@@ -1,0 +1,168 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "Codex Cloud adds live iPhone and iPad app previews",
+      "category": "feature_update",
+      "event_time": "2026-12-28T18:38:40Z",
+      "primary_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "facts": [
+        "OpenAI has added live iPhone and iPad app previews to Codex Cloud.",
+        "You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.",
+        "Building, signing and installing the native app still requires a Mac with Xcode."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+          "author": "@OpenAIDevs",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Anthropic removes hidden umber-finch device check from Claude Desktop",
+      "category": "discussion",
+      "event_time": "2026-12-27T19:55:00Z",
+      "primary_url": "https://www.ghacks.net/2026/12/29/claude-desktop-umber-finch-device-check/",
+      "facts": [
+        "The module, called umber-finch, is gone from version 20.3155.2 of the app for Windows and macOS.",
+        "Addy Osmani wrote on X that it was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude.",
+        "Anthropic says it did not read chats and has turned off the test."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/Sabo_0101/status/2138037161915998664",
+          "author": "@Sabo_0101",
+          "official": false
+        },
+        {
+          "url": "https://x.com/VandalCrow/status/2138037582533374166",
+          "author": "@VandalCrow",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Google AI Studio to allow free deployments from external coding agents",
+      "category": "feature_update",
+      "event_time": "2026-12-27T17:22:11Z",
+      "primary_url": "https://cryptobriefing.com/google-ai-studio-free-deployments-coding-agents/",
+      "facts": [
+        "Google’s Logan Kilpatrick announced the update.",
+        "The agents named include Antigravity, Codex, Claude Code and Open Code.",
+        "The feature is in early access testing and has not rolled out broadly yet."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+          "author": "@OfficialLoganK",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "OpenCode v2.7.0 released with Code Mode API and webfetch changes",
+      "category": "feature_update",
+      "event_time": "2026-12-29T08:51:00Z",
+      "primary_url": "https://opencode.ai/changelog",
+      "facts": [
+        "Scripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\"), controlled by the new opencode_api permission.",
+        "Replaced the standalone webfetch tool with fetch() inside Code Mode, still gated by the webfetch permission.",
+        "Subagents now wait for their background work before reporting, persistent: true keeps servers running."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/BlazerLiu/status/2138037343978426818",
+          "author": "@BlazerLiu",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Developers discuss combining Codex and Claude Code in workflows",
+      "category": "discussion",
+      "event_time": "2026-12-29T22:17:32Z",
+      "primary_url": null,
+      "facts": [
+        "Users report running Codex in terminal that can prompt commands to Claude CLI.",
+        "Some prefer using Fable and Opus for building and Codex for PR reviews."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/sukhvsin2/status/2138036724572016756",
+          "author": "@sukhvsin2",
+          "official": false
+        },
+        {
+          "url": "https://x.com/BirdMan_Phil/status/2138037573486612595",
+          "author": "@BirdMan_Phil",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "OpenBot adds support for more coding agents including Claude Code and OpenCode",
+      "category": "tool_launch",
+      "event_time": "2026-12-29T22:22:07Z",
+      "primary_url": null,
+      "facts": [
+        "New: Slack and Discord messaging for bots.",
+        "More coding agents: run bots on Hermes or OpenCode, and pick Claude Code directly in the bot editor.",
+        "Terminal client: openbot_cli gives full-screen chat with bots."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/PGeniusAI/status/2138037876713480376",
+          "author": "@PGeniusAI",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Community notes holiday quiet from major AI coding tools while open ones sprint",
+      "category": "trend",
+      "event_time": "2026-12-29T22:20:00Z",
+      "primary_url": null,
+      "facts": [
+        "opencode 2.7.0 and qwen code 0.34.0 both shipped today, 14 and 23 releases in 30 days.",
+        "meanwhile claude code's latest is still december 24 and codex cli december 23."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/BlazerLiu/status/2138037343978426818",
+          "author": "@BlazerLiu",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Users share experiences with cloud agents for coding across devices",
+      "category": "discussion",
+      "event_time": "2026-12-29T22:24:23Z",
+      "primary_url": null,
+      "facts": [
+        "Users switch between laptops and use cloud agents for launch task, demos, code review and merge from phone.",
+        "Some avoid closed platforms like Devin/Claude/Codex to try new tools."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/amanmibra/status/2138038446866460874",
+          "author": "@amanmibra",
+          "official": false
+        }
+      ]
+    }
+  ]
+}
