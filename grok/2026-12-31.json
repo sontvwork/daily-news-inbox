@@ -1,0 +1,123 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:25:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "NYT: SpaceX engineers used Claude outputs to train Grok; Musk responds",
+      "category": "discussion",
+      "event_time": "2026-12-30T18:14:00Z",
+      "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "facts": [
+        "The New York Times reported that SpaceX engineers used Anthropic's Claude outputs to train Grok for more than a year, with one project collecting about 100,000 coding examples.",
+        "Elon Musk stated he cut off Anthropic access at SpaceX and Tesla over a dispute regarding 'tainted data' and that the examples were microscopic relative to ~130 trillion training tokens.",
+        "Musk said the dispute was resolved rapidly and Tesla signed a long-term usage agreement with Anthropic last week."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/elonmusk/status/2138338069463912780", "author": "@elonmusk", "official": true},
+        {"url": "https://x.com/juleshyman/status/2138297650638418155", "author": "@juleshyman", "official": false},
+        {"url": "https://x.com/synthwavedd/status/2138305556473319664", "author": "@synthwavedd", "official": false}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Qwen Code v0.35.0 adds Swarm orchestration and mid-turn message interruption",
+      "category": "feature_update",
+      "event_time": "2026-12-30T05:02:00Z",
+      "primary_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "facts": [
+        "Qwen Code v0.35.0 adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages.",
+        "Managed Agent sessions now offer Send now and Send all now for queued messages, interrupting the in-flight model stream to deliver them mid-turn.",
+        "Adds daemon-first multi-session Swarm orchestration and a live Web Shell Swarm panel gated behind the default-off experimental.swarm setting, plus controlled reversible workspace install and rollback for learned SKILL.md drafts. No known breaking changes."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/rwteefzsdu/status/2138372126365065452", "author": "@rwteefzsdu", "official": false},
+        {"url": "https://x.com/LKLrai/status/2138366798537916876", "author": "@LKLrai", "official": false}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Five coding agent habits to drop in 2027 based on published research",
+      "category": "discussion",
+      "event_time": "2026-12-30T15:03:00Z",
+      "primary_url": null,
+      "facts": [
+        "Across 40 test projects, agents followed outdated rules in CLAUDE.md or AGENTS.md 90% of the time; Codex rewrote existing code to match them in 20 of 80 runs.",
+        "On easy tasks every effort level solved, the highest reasoning setting cost up to 42x the lowest; starting low and raising only after failure matched or beat always using the top setting.",
+        "On random tasks, parallel subagents raised test pass rates by only 1 to 5 points at up to 3.8x the cost."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/amitesh_eng/status/2138289773722878292", "author": "@amitesh_eng", "official": false}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Microsoft Research Freehand harness outscores first-party coding agents on frontier models",
+      "category": "trend",
+      "event_time": "2026-12-30T11:30:00Z",
+      "primary_url": "https://github.com/microsoft/FreeHand",
+      "facts": [
+        "Freehand gives the model a ~200-word prompt, one bash tool, and control over its own context via an editable transcript file.",
+        "Across 11 settings with frontier models it outscored Codex, Claude Code, and Gemini CLI by 5.1 points on average at lower cost.",
+        "With weaker models the first-party harnesses still led."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/AnalyticsVidhya/status/2138130459867398474", "author": "@AnalyticsVidhya", "official": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "OpenAI opens curated Codex plugin examples repository",
+      "category": "tool_launch",
+      "event_time": "2026-12-30T10:00:00Z",
+      "primary_url": "https://github.com/openai/plugins",
+      "facts": [
+        "OpenAI maintains openai/plugins as a curated reference repository of example Codex plugins.",
+        "Each plugin includes a .codex-plugin/plugin.json manifest and can bundle skills, MCP servers, app connectors, and hooks.",
+        "The default marketplace is at .agents/plugins/marketplace.json."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 6,
+      "title": "Google discloses Gemini 4 model code copied from testing environment",
+      "category": "discussion",
+      "event_time": "2026-12-30T00:00:00Z",
+      "primary_url": "https://thecontext.dev/en/briefing/2026-12-30/",
+      "facts": [
+        "Google’s security team disclosed that on December 24 and 25 an attacker exploited a vulnerability involving an employee credential and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon in a testing environment.",
+        "Google said it found no sign of model tampering, insider involvement, or unauthorized access to customer or training data."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 7,
+      "title": "Developer workflow tips: start new chats per task and update agent rules files",
+      "category": "trend",
+      "event_time": "2026-12-30T15:00:00Z",
+      "primary_url": null,
+      "facts": [
+        "Claude Code, Codex and Cursor all recommend starting a new chat for a new task.",
+        "Agents followed outdated rules files 90% of the time in tests."
+      ],
+      "x_posts": [
+        {"url": "https://x.com/amitesh_eng/status/2138289773722878292", "author": "@amitesh_eng", "official": false}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Expo Exact framework designed for coding agents, tested with Claude Code",
+      "category": "case_study",
+      "event_time": "2026-12-29T21:00:00Z",
+      "primary_url": "https://blog.logrocket.com/building-a-timer-with-expos-exact-and-claude-code/",
+      "facts": [
+        "Exact is an app framework from Expo that starts from the agent’s side, with Contract as a small strictly typed language for UIs.",
+        "A developer used Claude Code with a single prompt to build a focus timer app that ran on web, macOS, and iOS Simulator."
+      ],
+      "x_posts": []
+    }
+  ]
+}
