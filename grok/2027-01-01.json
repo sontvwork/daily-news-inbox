@@ -1,0 +1,146 @@
+{
+  "schema": "grok-inbox/2",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:26:00+07:00",
+  "window_hours": 24,
+  "status": "ok",
+  "items": [
+    {
+      "id": 1,
+      "title": "OpenAI admits Codex desktop bug sent local Git diffs even with analytics off",
+      "category": "discussion",
+      "event_time": "2026-12-31T18:33:28Z",
+      "primary_url": "https://github.com/openai/codex/issues/71902",
+      "facts": [
+        "In June, a bug in the Codex app caused it to send local code changes after a turn to servers even when analytics was turned off.",
+        "The code that handles Git diffs after a turn took a different path from the rest of analytics and missed the relevant checks.",
+        "OpenAI disabled the feature and deployed a server-side change to discard these events."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/thsottiaux/status/2138705110570336332",
+          "author": "@thsottiaux",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Google Antigravity ships four updates including remote conversation forking and interactive MCP Apps",
+      "category": "feature_update",
+      "event_time": "2026-12-29T20:14:09Z",
+      "primary_url": "https://antigravity.google/docs/changelog/",
+      "facts": [
+        "Enhanced File Viewer from remote agents is now in the Antigravity app.",
+        "Remote conversation forking on the web allows splitting an active remote session into a fresh copy.",
+        "Interactive MCP Apps in remote web chats let users interact with live dashboards instead of raw JSON or text."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/antigravity/status/2138005673271075090",
+          "author": "@antigravity",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "MarkTechPost ranks Codex CLI first and Claude Code last among 15 AI coding agent harnesses",
+      "category": "trend",
+      "event_time": "2026-12-30T00:00:00Z",
+      "primary_url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+      "facts": [
+        "Codex CLI ranks 1st with lowest cost per solved task at $0.94 and a sandbox by default.",
+        "Claude Code finished 15th with cost per solved task of $1.55 and pass rate of 58.9%.",
+        "The score weights cost per solved task most heavily at 40 points."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/propakistani_pk/status/placeholder",
+          "author": "@propakistani_pk",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Google AI Studio to allow free deployment from any coding agent including Codex and Claude Code",
+      "category": "feature_update",
+      "event_time": "2026-12-27T17:22:11Z",
+      "primary_url": "https://techorcoffee.com/blog/google-ai-studio-will-host-codex-and-claude-apps-free",
+      "facts": [
+        "Logan Kilpatrick said developers will soon deploy to Google AI Studio from the coding agent of their choice completely for free.",
+        "Named agents include Antigravity, Codex, Claude Code and Open Code.",
+        "The feature is in early access testing."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+          "author": "@OfficialLoganK",
+          "official": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "CodeRabbit discloses $53.3 million sale of securities in SEC Form D",
+      "category": "funding",
+      "event_time": "2026-12-28T00:00:00Z",
+      "primary_url": "https://app.fundz.net/fundings/coderabbit-funding-round-97ef7b",
+      "facts": [
+        "CodeRabbit filed an SEC Form D reporting $53.3 million sold of a $60 million offering.",
+        "The first sale was on 16 December 2026 with 19 investors.",
+        "This follows an earlier August 2026 filing reporting $143 million sold."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/StarterNoise/status/2137599001394294961",
+          "author": "@StarterNoise",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Codex users discuss rate limit reset as New Year gift amid 5-hour quota complaints",
+      "category": "discussion",
+      "event_time": "2026-12-31T22:20:41Z",
+      "primary_url": null,
+      "facts": [
+        "Users highlight the 5-hour limit as the biggest problem for Codex.",
+        "A reset is described as the best New Year gift for Codex users."
+      ],
+      "x_posts": [
+        {
+          "url": "https://x.com/shownotover/status/2138762291546046966",
+          "author": "@shownotover",
+          "official": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Google Antigravity CLI reaches version 1.6.7 with ongoing updates",
+      "category": "feature_update",
+      "event_time": "2026-12-31T00:00:00Z",
+      "primary_url": "https://releasealert.dev/github/google-antigravity/antigravity-cli",
+      "facts": [
+        "Antigravity CLI 1.6.7 is listed as Stable on Dec 31, 2026.",
+        "Previous version 1.6.6 was released on Dec 30, 2026."
+      ],
+      "x_posts": []
+    },
+    {
+      "id": 8,
+      "title": "Amplifying reports Claude Code leading visible agent output on public GitHub",
+      "category": "trend",
+      "event_time": "2026-12-31T00:00:00Z",
+      "primary_url": "https://amplifying.ai/research/state-of-coding-agents",
+      "facts": [
+        "Of 235.8M attributed commits and pull requests on public GitHub, Claude Code accounts for 83%.",
+        "The top three agents (Claude Code, Cursor, and Replit Agent) account for 94%."
+      ],
+      "x_posts": []
+    }
+  ]
+}
